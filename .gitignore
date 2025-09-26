@@ -1,0 +1,68 @@
+# ---- .NET Core ----
+bin/
+obj/
+out/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.vs/
+
+# Paketler
+*.nupkg
+*.snupkg
+*.nuspec
+packages/
+*.dll
+*.exe
+*.app
+*.db
+
+# Rider / VS Code / JetBrains
+.idea/
+.vscode/
+*.DotSettings.user
+
+# Publish çıktıları
+publish/
+wwwroot/
+appsettings.*.json
+
+# Logs
+*.log
+logs/
+log/
+*.tld
+
+# Secret configs
+secrets.json
+*.pfx
+*.key
+
+# ---- Node / React ----
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp
+.pnp.js
+.cache/
+dist/
+build/
+
+# Editor stuff
+.DS_Store
+Thumbs.db
+
+# Env files
+.env
+.env.local
+.env.*.local
+
+# Coverage / test
+coverage/
+*.lcov
+
+# ---- OS ----
+*.swp
+*.swo
